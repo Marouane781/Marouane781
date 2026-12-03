@@ -24,12 +24,12 @@ Le dépôt est privé, car le code appartient à l'entreprise. Je peux le prése
 
 ## Projets
 
-Cliquez sur le nom d'un projet pour ouvrir son dépôt, quand il est public.
+Cliquez sur le nom d'un projet pour ouvrir son dépôt.
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
 | [Implémentation de ChaCha20](https://github.com/Marouane781/SAE-Cryptographie) | Algorithme de chiffrement de TLS 1.3 codé sans bibliothèque externe, conforme à la RFC 8439, validé avec PyCryptodome | Python |
-| Gestion de parc informatique | Application web de gestion des utilisateurs, des machines et des droits d'accès, en équipe de 5. J'étais responsable de la partie réseau et système | Apache, MariaDB, Fail2Ban |
+| [Gestion de parc informatique](https://github.com/Marouane781/SAE-Gestion-parc-informatique) | Application web de gestion des utilisateurs, des machines et des droits d'accès, en équipe de 5. J'étais responsable de la partie réseau et système | Apache, MariaDB, Fail2Ban |
 
 ## Compétences
 
